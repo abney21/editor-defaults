@@ -1,0 +1,49 @@
+profile: strict
+editorconfig:
+  root: true
+  defaults:
+    charset: utf-8
+    end_of_line: lf
+    insert_final_newline: true
+    trim_trailing_whitespace: true
+    indent_style: space
+    indent_size: 2
+  overrides:
+    python:
+      extensions:
+        - .py
+        - .pyi
+      indent_size: 4
+      max_line_length: 88
+    go:
+      extensions:
+        - .go
+      indent_style: tab
+    rust:
+      extensions:
+        - .rs
+        - .toml
+      indent_size: 4
+    yaml:
+      extensions:
+        - .yml
+        - .yaml
+      indent_size: 2
+    shell:
+      extensions:
+        - .sh
+        - .bash
+      indent_size: 2
+    markdown:
+      extensions:
+        - .md
+        - .markdown
+      trim_trailing_whitespace: false
+    makefile:
+      names:
+        - Makefile
+      indent_style: tab
+notes:
+  - '.editorconfig is the source of truth.'
+  - 'The shell helper copies only the root file.'
+  - 'Per-language values mirror the tracked config.'

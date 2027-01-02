@@ -82,4 +82,4 @@ The test script uses temporary directories, checks idempotence, and verifies tha
 
 ## Limits
 
-The helper manages only `.editorconfig`. It does not install editor plugins, rewrite source files, or parse every YAML feature. Keep machine-specific rules in a separate untracked file.
+The helper manages only `.editorconfig`. It does not install editor plugins, rewrite source files, or parse every YAML feature. Keep machine-specific rules in a separate untracked file. Remove the installed file with rm .editorconfig when a project no longer wants the defaults.
